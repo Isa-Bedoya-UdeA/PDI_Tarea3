@@ -1,0 +1,28 @@
+# Core
+streamlit>=1.32.0
+streamlit-extras>=0.4.0
+
+# Deep Learning (CPU; ajustar si tienes GPU CUDA)
+torch>=2.2.0
+torchvision>=0.17.0
+
+# Data
+numpy>=1.26.0
+pandas>=2.0.0
+pillow>=10.0.0
+
+# Visualización
+matplotlib>=3.8.0
+seaborn>=0.13.0
+plotly>=5.18.0
+
+# Métricas y evaluación
+scikit-learn>=1.4.0
+scipy>=1.11.0
+
+# Dataset (opcional, para descarga desde Kaggle)
+kaggle>=1.6.0
+
+# Utilidades
+tqdm>=4.66.0
+pyyaml>=6.0

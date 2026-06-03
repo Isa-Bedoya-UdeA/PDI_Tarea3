@@ -1,0 +1,105 @@
+# ============================================================================
+# Python
+# ============================================================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# ============================================================================
+# Modelos entrenados (son grandes: ~66 MB cada uno)
+# ============================================================================
+models/*.pt
+models/*.pth
+models/*.ckpt
+models/*.pkl
+
+# Excepcion: README de los modelos
+!models/.gitkeep
+
+# ============================================================================
+# Datos crudos (Fruits 360 son ~6 GB, se descargan via kagglehub)
+# ============================================================================
+data/raw/*
+data/raw/fruits-360/
+data/raw/.cache/
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# ============================================================================
+# Outputs regenerables (el modelo los regenera al entrenar)
+# ============================================================================
+outputs/generations/*.png
+outputs/generations/*.jpg
+outputs/plots/*.png
+outputs/logs/*.log
+outputs/logs/*.txt
+outputs/logs/train_ui_*.log
+outputs/logs/training_state.txt
+outputs/logs/history.json
+!outputs/generations/.gitkeep
+!outputs/plots/.gitkeep
+!outputs/logs/.gitkeep
+
+# Mantener imagenes de muestra que son utiles para la presentacion
+!outputs/generations/muestra_*.png
+!outputs/generations/real_*.png
+
+# ============================================================================
+# Cache de kagglehub (por si se baja a una subcarpeta del proyecto)
+# ============================================================================
+.cache/
+kagglehub_cache/
+
+# ============================================================================
+# Entornos virtuales
+# ============================================================================
+venv/
+env/
+.venv/
+.python-version
+
+# ============================================================================
+# IDEs
+# ============================================================================
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# ============================================================================
+# Archivos del sistema operativo Windows
+# ============================================================================
+[Dd]esktop.ini
+ehthumbs.db
+ehthumbs_vista.db
+$RECYCLE.BIN/
+
+# ============================================================================
+# Archivos temporales y de testing
+# ============================================================================
+*.tmp
+*.bak
+*.swp
+*~
+nul
+
+# Logs varios
+*.log
+
+# ============================================================================
+# Datos sensibles (por si el usuario agrega credenciales)
+# ============================================================================
+.env
+*.key
+*.pem
+secrets.yaml
+credentials.json
