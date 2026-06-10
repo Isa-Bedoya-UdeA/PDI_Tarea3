@@ -24,7 +24,6 @@ from .utils import (
     NUM_WORKERS, SEED, set_seed, ensure_dir,
 )
 
-
 # ============================================================================
 # DESCARGA DEL DATASET
 # ============================================================================
@@ -36,7 +35,6 @@ DEFAULT_CLASSES = [
     "Peach 3", "Cherry 3", "Pear 9", "Avocado Black 2", "Papaya 2",
     "Plum 4", "Tomato 8",
 ]
-
 
 def _find_dataset_in_cache(dataset_slug: str = "moltean/fruits") -> Optional[Path]:
     """Busca el dataset Fruits 360 ya descargado en el cache de kagglehub."""
